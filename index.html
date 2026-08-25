@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WeatherGPT</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🌦️ WeatherGPT</h1>
+
+    <p>Conversational AI for Weather</p>
+
+    <input
+        id="city"
+        type="text"
+        placeholder="Enter city"
+    >
+
+    <button onclick="getWeather()">
+        Search
+    </button>
+
+    <div id="weather">
+        Search for a city to see the weather.
+    </div>
+    <section class="chat-section">
+
+    <h2>🤖 Ask WeatherGPT</h2>
+
+    <div id="chat-box">
+        <div class="bot-message">
+            Hi! 👋 Ask me something about the weather.
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input
+            id="user-question"
+            type="text"
+            placeholder="Ask about the weather..."
+        >
+
+        <button onclick="askWeatherGPT()">
+            Ask
+        </button>
+    </div>
+
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
